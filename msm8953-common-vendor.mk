@@ -210,6 +210,7 @@ PRODUCT_PACKAGES += \
     libdrc \
     libsmwrapper \
     libsurround_3mic_proc \
+    libhypv_intercept \
     libvqzip \
     com.qualcomm.qti.ant@1.0 \
     com.qualcomm.qti.imscmservice@1.0 \
