@@ -111,7 +111,6 @@ PRODUCT_PACKAGES += \
     libQTapGLES \
     libq3dtools_adreno \
     android.hardware.bluetooth@1.0-impl-qti \
-    vendor.qti.hardware.bluetooth_audio@2.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.0-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vulkan.msm8953 \
@@ -132,8 +131,8 @@ PRODUCT_PACKAGES += \
     libaudioconfigstore \
     libaudioparsers \
     libbccQTI \
-    libbluetooth_audio_session_qti \
     libbtnv \
+    libsoc_helper \
     libc2d30_bltlib \
     libcne \
     libcneapiclient \
