@@ -179,7 +179,6 @@ PRODUCT_PACKAGES += \
     libsdm-color \
     libsdm-diag \
     libsdm-disp-vndapis \
-    libsdmextension \
     libsdsprpc \
     libsensor1 \
     libsensor_reg \
